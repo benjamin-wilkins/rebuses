@@ -2,6 +2,21 @@
 
 A simple rebus game - live demo [here](https://benjamin-wilkins.github.io/rebuses/).
 
+## How to play
+
+Solve each picture puzzle by combining the letters, sounds and symbols into
+a word or phrase. For example, **STAR + 🐟** could stand for **starfish**.
+
+1. Type your guess in the box below the puzzle and select **Check Answer**.
+   Capitalization doesn't matter, but include spaces between words.
+2. A wrong guess reveals a hint. You can try again without losing points.
+3. A correct answer adds one to **Correct** and takes you to the next puzzle.
+   After the last puzzle, play continues from the first with your score intact.
+
+To skip around, select **Random** or enter a puzzle number from 1 to the
+displayed total and select **Go**. Neither changes your score. There's no
+target score or final round. Reload the page to start over at zero.
+
 ## Add a new rebus
 
 To do this you don't even need to know how to code.
