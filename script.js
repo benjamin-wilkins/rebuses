@@ -81,7 +81,7 @@ var rebuses = [
   },
   {
     "rebus" : "🐽 + 🐢",
-    "answer" : "PIG NOSED TURTLE"
+    "answer" : "PIG NOSED TURTLE",
     "hint" : "An animal with a pig nose"
   }
 ];
